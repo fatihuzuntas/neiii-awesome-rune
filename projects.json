@@ -172,6 +172,14 @@
       "description": "T3 Code Desktop recreated in Rune for Linux, targeting 1:1 parity with the nightly build."
     },
     {
+      "name": "unhusk",
+      "category": "Apps",
+      "subcategory": "Developer Tools",
+      "url": "https://github.com/fatihuzuntas/unhusk",
+      "image": "https://raw.githubusercontent.com/fatihuzuntas/unhusk/main/docs/assets/logo.png",
+      "description": "Command-line checker for Electron apps ported to Rune: it plays the same steps in both and reports every screen, word and style that differs. It does not translate code."
+    },
+    {
       "name": "Darkline",
       "category": "Apps",
       "subcategory": "Productivity",
